@@ -6,6 +6,10 @@ public class Main {
         System.out.println(age>=18 && age <=30);
         System.out.println(age<18 || age > 60);
         System.out.println(!x);
+//and تتوقف عن فحص الشرط الثاني إذا كان الأول خطأ
+// or تتوقف عن فحص الشرط الثاني إذا كان الأول صحيح
+System.out.println(age >21 && ++age >21);
+System.out.println(age) ;
         
     }
 }
