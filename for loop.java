@@ -7,8 +7,9 @@ public class Main {
         for (int I =5 ; I>=1; I--){
         System.out.println(I);
         } 
-        for (int z = 0 ; z<=10; z+=2);
+        System.out.println("\n");
+        for (int z = 0 ; z<=10; z+=2){
         System.out.println(z);
-        
+       } 
         }
     }
